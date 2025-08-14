@@ -1,0 +1,32 @@
+name: iscon_gathiya
+description: A modern Flutter app (frontend-only) for Iscon Gathiya
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  shared_preferences: 2.2.2   # Downgraded to work with NDK 26.x
+  google_fonts: ^6.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/logo.png
+    - assets/images/items/gathiya.png
+    - assets/images/items/fafada.png
+    - assets/images/items/jalebi.png
+    - assets/images/items/papdi.png
+    - assets/images/items/khaman.png
+    - assets/images/items/thepla.png
+    - assets/images/items/samosa.png
+    - assets/images/items/kachori.png
